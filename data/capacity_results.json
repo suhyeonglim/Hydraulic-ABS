@@ -1,0 +1,232 @@
+{
+  "cases": [
+    {
+      "case": 1,
+      "true_scales": [
+        0.944552,
+        1.056505,
+        0.904876,
+        1.023763
+      ],
+      "fit": {
+        "fit_seconds": 69.8667429999914,
+        "selected_update": 47,
+        "surrogate_rmse_bar": 0.4172007685780297,
+        "scales": [
+          0.9053223957029621,
+          1.0508437896088982,
+          0.8782375813927714,
+          1.0378646870436439
+        ]
+      },
+      "parameter_are_pct": [
+        4.153249826059103,
+        0.5358432180729622,
+        2.9438750289795035,
+        1.3774366766179158
+      ],
+      "mean_parameter_are_pct": 2.2526011874323713,
+      "held_out": [
+        {
+          "schedule": "front_short",
+          "nominal_rmse_bar": 0.5325221814352202,
+          "fitted_rmse_bar": 0.3548230782992541
+        },
+        {
+          "schedule": "rear_short",
+          "nominal_rmse_bar": 0.6430389377465923,
+          "fitted_rmse_bar": 0.3528307769010866
+        },
+        {
+          "schedule": "front_mild_early",
+          "nominal_rmse_bar": 0.5638366998270563,
+          "fitted_rmse_bar": 0.36446302149083937
+        }
+      ],
+      "missing_schedules": []
+    },
+    {
+      "case": 2,
+      "true_scales": [
+        1.003061,
+        1.001839,
+        1.095655,
+        0.943283
+      ],
+      "fit": {
+        "fit_seconds": 66.25389369996265,
+        "selected_update": 48,
+        "surrogate_rmse_bar": 0.44770213737800896,
+        "scales": [
+          0.9496518635512405,
+          1.0032594193511999,
+          1.0921979982696493,
+          0.9441328005381544
+        ]
+      },
+      "parameter_are_pct": [
+        5.32461499836595,
+        0.1417811994941287,
+        0.31551918535951406,
+        0.09008966960650788
+      ],
+      "mean_parameter_are_pct": 1.4680012632065251,
+      "held_out": [
+        {
+          "schedule": "front_short",
+          "nominal_rmse_bar": 0.24647865201927818,
+          "fitted_rmse_bar": 0.5217965747166403
+        },
+        {
+          "schedule": "rear_short",
+          "nominal_rmse_bar": 0.30015703911337854,
+          "fitted_rmse_bar": 0.4133242730986096
+        },
+        {
+          "schedule": "front_mild_early",
+          "nominal_rmse_bar": 0.16091410127985253,
+          "fitted_rmse_bar": 0.5067996802620344
+        }
+      ],
+      "missing_schedules": []
+    },
+    {
+      "case": 3,
+      "true_scales": [
+        1.033415,
+        1.076222,
+        0.932746,
+        1.043208
+      ],
+      "fit": {
+        "fit_seconds": 63.032588799949735,
+        "selected_update": 46,
+        "surrogate_rmse_bar": 0.4392291072009875,
+        "scales": [
+          0.9926676412026909,
+          1.07552566068535,
+          0.9345609218752988,
+          1.067696005214589
+        ]
+      },
+      "parameter_are_pct": [
+        3.942981164131454,
+        0.0647022003499198,
+        0.19457836059322275,
+        2.347375136558494
+      ],
+      "mean_parameter_are_pct": 1.6374092154082724,
+      "held_out": [
+        {
+          "schedule": "front_short",
+          "nominal_rmse_bar": 0.7106063744063035,
+          "fitted_rmse_bar": 0.37981420261668675
+        },
+        {
+          "schedule": "rear_short",
+          "nominal_rmse_bar": 0.6454041621750907,
+          "fitted_rmse_bar": 0.32009615528997976
+        },
+        {
+          "schedule": "front_mild_early",
+          "nominal_rmse_bar": 0.6672568540018714,
+          "fitted_rmse_bar": 0.3683841824279082
+        }
+      ],
+      "missing_schedules": []
+    },
+    {
+      "case": 4,
+      "true_scales": [
+        0.892555,
+        0.957672,
+        1.03956,
+        1.085053
+      ],
+      "fit": {
+        "fit_seconds": 69.92956349998713,
+        "selected_update": 41,
+        "surrogate_rmse_bar": 0.41867782443122,
+        "scales": [
+          0.8574118680150603,
+          0.9594663212273952,
+          1.0874907584894307,
+          1.0956320727160336
+        ]
+      },
+      "parameter_are_pct": [
+        3.937363186015397,
+        0.1873628160158347,
+        4.61067744905832,
+        0.9749821175586426
+      ],
+      "mean_parameter_are_pct": 2.4275963921620485,
+      "held_out": [
+        {
+          "schedule": "rear_short",
+          "nominal_rmse_bar": 1.1946968649012684,
+          "fitted_rmse_bar": 0.3339255415638392
+        },
+        {
+          "schedule": "front_mild_early",
+          "nominal_rmse_bar": 1.1810493335553283,
+          "fitted_rmse_bar": 0.4702347508540808
+        }
+      ],
+      "missing_schedules": [
+        "front_short"
+      ]
+    },
+    {
+      "case": 5,
+      "true_scales": [
+        1.102749,
+        0.89421,
+        1.019127,
+        0.908201
+      ],
+      "fit": {
+        "fit_seconds": 69.72865989990532,
+        "selected_update": 35,
+        "surrogate_rmse_bar": 0.45520948637966163,
+        "scales": [
+          1.0394940754861326,
+          0.8971571070727937,
+          0.981280597532465,
+          0.9094073978450966
+        ]
+      },
+      "parameter_are_pct": [
+        5.736112616186217,
+        0.3295766176618198,
+        3.7136100277526674,
+        0.13283379396153983
+      ],
+      "mean_parameter_are_pct": 2.478033263890561,
+      "held_out": [
+        {
+          "schedule": "front_short",
+          "nominal_rmse_bar": 1.21740582994676,
+          "fitted_rmse_bar": 0.4524085929608965
+        },
+        {
+          "schedule": "rear_short",
+          "nominal_rmse_bar": 1.1574017531887344,
+          "fitted_rmse_bar": 0.4129717490779959
+        },
+        {
+          "schedule": "front_mild_early",
+          "nominal_rmse_bar": 1.2114484929572626,
+          "fitted_rmse_bar": 0.4678705228247425
+        }
+      ],
+      "missing_schedules": []
+    }
+  ],
+  "parameter_mare_pct": 2.0527282644199554,
+  "mean_nominal_rmse_bar": 0.745158376896714,
+  "mean_fitted_rmse_bar": 0.4085530787417567,
+  "evaluated_pairs": 14,
+  "improved_pairs": 11,
+  "mean_fit_seconds": 67.76228977995925
+}
